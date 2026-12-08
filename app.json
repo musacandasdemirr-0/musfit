@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "MUSFİT",
+    "slug": "musfit",
+    "version": "0.1.0",
+    "scheme": "musfit",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.musfit.app",
+      "versionCode": 1,
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive.png",
+        "monochromeImage": "./assets/mono.png",
+        "backgroundColor": "#080E16"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/adaptive.png",
+          "imageWidth": 160,
+          "backgroundColor": "#080E16"
+        }
+      ],
+      "expo-status-bar"
+    ]
+  }
+}
