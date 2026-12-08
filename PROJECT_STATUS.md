@@ -26,3 +26,7 @@ Sonraki adım, Android cihaz kontrolü ve Supabase Auth, RLS ve onboarding dilim
 ## Android emülatör doğrulaması
 
 Android Studio'nun gömülü JDK 25.0.4.1 sürümüyle, Gradle 9.4.1 kullanılarak ARM64 Debug APK derlendi. Gradle Build Tools 37.0.0, NDK 27.1.12297006 ve CMake 3.22.1 bileşenlerini kurdu. APK Android 17 / API 37 emülatörüne yüklendi ve Metro üzerinden “Bugün” ekranı görüntülendi. Kalori ve makro kartları boş günlük değerlerini gösterdi. Bu oturumda yeni sağlık kaydı girilmedi. Preview APK ve fiziksel cihaz doğrulaması bekliyor.
+
+## Fiziksel Android telefon
+
+ARM64 Debug APK USB üzerinden Samsung telefona kuruldu. ADB reverse ile yerel Metro'ya bağlandı ve “Bugün”, “Günlük kalori”, “Makro besinler” ve “Günün kayıtları” öğeleri telefonda doğrulandı. Fiziksel cihazda kayıt kalıcılığı ve bağımsız Preview APK bekliyor.
