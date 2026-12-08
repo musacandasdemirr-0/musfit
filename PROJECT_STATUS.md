@@ -22,3 +22,7 @@ macOS 26.6.2 arm64, Node.js 24.22.3 ve çalışma alanına alınan npm 11.6.2. E
 - GitHub Actions dosyası hazır. Uzak repository ve cloud build kullanılmadı.
 
 Sonraki adım, Android cihaz kontrolü ve Supabase Auth, RLS ve onboarding dilimini geliştirmektir.
+
+## Android emülatör doğrulaması
+
+Android Studio'nun gömülü JDK 25.0.4.1 sürümüyle, Gradle 9.4.1 kullanılarak ARM64 Debug APK derlendi. Gradle Build Tools 37.0.0, NDK 27.1.12297006 ve CMake 3.22.1 bileşenlerini kurdu. APK Android 17 / API 37 emülatörüne yüklendi ve Metro üzerinden “Bugün” ekranı görüntülendi. Kalori ve makro kartları boş günlük değerlerini gösterdi. Bu oturumda yeni sağlık kaydı girilmedi. Preview APK ve fiziksel cihaz doğrulaması bekliyor.
